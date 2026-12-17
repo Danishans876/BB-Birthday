@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secret Birthday Gift for Bouchra ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+
+  <main class="app">
+    <header class="top-title">
+      <span>Secret</span> <strong>Birthday Gift</strong>
+    </header>
+
+    <!-- SCREEN 1: Welcome / YES-NO -->
+    <section class="screen active" id="welcome">
+      <div class="decor confetti" aria-hidden="true">✦ ✧ ✿ ✦ ✧ ✿ ✦</div>
+      <div class="card welcome-card">
+        <p class="handwritten">I have made something special for you…</p>
+        <div class="cute-couple" aria-hidden="true">
+          <div class="person person-one"><span class="hair"></span><span class="face">♥</span><span class="body"></span></div>
+          <div class="person person-two"><span class="hair"></span><span class="face">☺</span><span class="body"></span></div>
+          <div class="heart-big">♥</div>
+        </div>
+        <h1>Do you wanna see it, Bouchra?</h1>
+        <p class="sub">A tiny surprise made with a lot of love ❤️</p>
+        <div class="button-row">
+          <button class="btn yes" id="yesBtn">YES ❤️</button>
+          <button class="btn no" id="noBtn">NO 🙈</button>
+        </div>
+        <p class="small-note" id="noMessage" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: Countdown -->
+    <section class="screen" id="countdown">
+      <div class="curtains">
+        <div class="clock-face"><span class="clock-hand"></span><span class="clock-center"></span></div>
+        <div class="countdown-box">
+          <small>✦ MIDNIGHT COUNTDOWN ✦</small>
+          <strong id="countNumber">3</strong>
+          <span>Get ready for your surprise…</span>
+        </div>
+      </div>
+      <p class="screen-caption">Every second brings a little more love ❤️</p>
+    </section>
+
+    <!-- SCREEN 3: Secret passcode -->
+    <section class="screen" id="passcode">
+      <div class="passcode-layout card">
+        <div class="birthday-postcard">
+          <div class="postcard-art">🎂<br><span>HAPPY<br>BIRTHDAY</span><br>🎈</div>
+          <p>A little gift, just for you</p>
+        </div>
+        <div class="keypad-area">
+          <h2>Enter our secret code</h2>
+          <p class="sub">4 little numbers to unlock your surprise ❤️</p>
+          <div class="code-dots" id="codeDots"><i></i><i></i><i></i><i></i></div>
+          <div class="keypad" id="keypad">
+            <button data-key="1">1</button><button data-key="2">2</button><button data-key="3">3</button>
+            <button data-key="4">4</button><button data-key="5">5</button><button data-key="6">6</button>
+            <button data-key="7">7</button><button data-key="8">8</button><button data-key="9">9</button>
+            <button data-key="clear">⌫</button><button data-key="0">0</button><button data-key="submit">♥</button>
+          </div>
+          <p id="codeMessage" class="small-note" aria-live="polite">Hint: the code is a little love message 😉</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 4: Gift boxes -->
+    <section class="screen" id="gifts">
+      <div class="card gift-card">
+        <p class="handwritten">Three little gifts for my favorite person</p>
+        <h2>Choose a gift, Bouchra 🎁</h2>
+        <div class="gift-row">
+          <button class="gift" data-gift="0"><span>🎁</span><small>Gift One</small></button>
+          <button class="gift" data-gift="1"><span>🎁</span><small>Gift Two</small></button>
+          <button class="gift" data-gift="2"><span>🎁</span><small>Gift Three</small></button>
+        </div>
+        <p id="giftMessage" class="gift-message">Tap each gift to discover a little surprise.</p>
+        <button class="btn yes next-btn" id="toMemories" disabled>Open Our Memories →</button>
+      </div>
+    </section>
+
+    <!-- SCREEN 5: Memories -->
+    <section class="screen" id="memories">
+      <div class="card memory-card">
+        <h2 class="ribbon-title">OUR MEMORIES ✦</h2>
+        <p class="sub">Little moments that mean so much</p>
+        <div class="memory-grid">
+          <button class="memory" data-memory="0"><img src="assets/memory1.svg" alt="Cute memory placeholder"><strong>Our First Conversation</strong><small>Every story starts somewhere ❤️</small></button>
+          <button class="memory" data-memory="1"><img src="assets/memory2.svg" alt="Cute memory placeholder"><strong>My Favorite Person</strong><small>You make ordinary days special</small></button>
+          <button class="memory" data-memory="2"><img src="assets/memory3.svg" alt="Cute memory placeholder"><strong>Your Beautiful Smile</strong><small>A smile I never want to forget</small></button>
+        </div>
+        <p id="memoryMessage" class="small-note">Tap a memory card to read its message.</p>
+        <button class="btn yes next-btn" id="toLetter">Read My Letter →</button>
+      </div>
+    </section>
+
+    <!-- SCREEN 6: Letter -->
+    <section class="screen" id="letter">
+      <div class="card letter-card">
+        <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the birthday letter">
+          <div class="envelope-flap"></div><div class="envelope-heart">♥</div>
+          <span>For Bouchra, with love</span>
+        </div>
+        <article class="letter-paper" id="letterPaper">
+          <h2>To my beautiful Bouchra ❤️</h2>
+          <p id="letterText"></p>
+          <p class="signature">Always sending you love,<br><strong>Ayaan ❤️</strong></p>
+        </article>
+        <p class="small-note" id="letterHint">Tap the envelope to open your letter.</p>
+        <button class="btn yes next-btn hidden" id="toCake">One Last Surprise →</button>
+      </div>
+    </section>
+
+    <!-- SCREEN 7: Cake / final -->
+    <section class="screen" id="cake">
+      <div class="card cake-card">
+        <h1>Happy Birthday, Bouchra! 🎂</h1>
+        <p class="sub">Make a wish, my love ✨</p>
+        <div class="cake" id="cakeButton" role="button" tabindex="0" aria-label="Blow out the candles">
+          <div class="flames"><span class="flame"></span><span class="flame"></span><span class="flame"></span></div>
+          <div class="candles"><i></i><i></i><i></i></div>
+          <div class="cake-top"></div><div class="cake-middle"></div><div class="cake-bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+        <p id="cakeMessage">Tap the cake to blow out the candles and make a wish!</p>
+        <div class="final-message hidden" id="finalMessage">
+          <h2>You're my favorite surprise in life ❤️</h2>
+          <p>May your day be full of laughter, warmth, beautiful dreams, and all the happiness you deserve.</p>
+          <p class="signature">Happy Birthday, my Bouchra!<br>— Ayaan</p>
+        </div>
+        <button class="btn yes" id="replayBtn">Replay My Surprise ↻</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal hidden" id="photoModal" role="dialog" aria-modal="true">
+    <div class="modal-box"><button id="closeModal" class="close-modal" aria-label="Close">×</button><h2 id="modalTitle"></h2><p id="modalBody"></p></div>
+  </div>
+  <script src="script.js"></script>
+
+  <audio id="birthdayMusic" loop>
+    <source src="assets/happy-birthday.mp3" type="audio/mpeg">
+</audio>
+</body>
+</html>
