@@ -20,9 +20,12 @@ let noIndex = 0;
 document.getElementById("noBtn").addEventListener("click", () => {
   document.getElementById("noMessage").textContent = noMessages[noIndex++ % noMessages.length];
 });
-document.getElementById("yesBtn").addEventListener("click", async () => {
-  playBirthdaySong();
+document.getElementById("yesBtn").addEventListener("click", async () =>
+  {
+    
+  playBirthdaySong(); // Y button click hote hi song start
   showScreen("countdown");
+
   const number = document.getElementById("countNumber");
   for (let n = 3; n >= 1; n--) {
     number.textContent = n;
